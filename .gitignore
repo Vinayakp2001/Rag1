@@ -1,0 +1,67 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ======================
+# Virtual Environment
+# ======================
+venv/
+env/
+.venv/
+
+# ======================
+# VS Code / IDE
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# Kiro (your project folder)
+# ======================
+.kiro/
+
+# ======================
+# Vector DB / Local storage
+# ======================
+chroma_db/
+
+# ======================
+# Logs / Audit files
+# ======================
+*.log
+*.jsonl
+audit_log.jsonl
+
+# ======================
+# Generated / extracted data
+# ======================
+reach_extracted/
+synthetic_data/
+
+# ======================
+# Environment variables
+# ======================
+.env
+.env.*
+
+# ======================
+# Testing / tooling caches
+# ======================
+.pytest_cache/
+.mypy_cache/
+
+# ======================
+# OS junk files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Large generated artifacts (optional)
+# ======================
+Reach - Standalone.html

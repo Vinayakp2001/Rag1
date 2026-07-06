@@ -1,0 +1,17 @@
+langchain>=0.2.16
+langchain-openai>=0.1.23
+langchain-community>=0.2.16
+langchain-text-splitters>=0.2.0
+chromadb>=0.5.3
+openai>=1.40.0
+fastapi>=0.112.0
+pymupdf>=1.25.0
+pandas>=2.2.2
+python-jose[cryptography]>=3.3.0
+uvicorn>=0.30.6
+python-multipart>=0.0.9
+pydantic>=2.8.2
+requests>=2.32.0
+# Ollama is a local server, not a pip package.
+# Install from: https://ollama.com/download
+# Then run: ollama pull llama3.2 && ollama pull nomic-embed-text
